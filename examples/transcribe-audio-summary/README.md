@@ -14,13 +14,14 @@ This workflow finds and downloads the latest audio file uploaded to the user's g
 
 This workflow template is perfect for content creators, researchers, students, or anyone who regularly works with audio files and needs to transcribe and summarize them for easy reference and organization.
 
-It contains an minimal Next.js app,with an api endpoint as well as config files.
+It contains an minimal Next.js app,with an api endpoint as well as config files.The code to recreate the agent is located in agents-sdk in typescript and python.
 
 ## What You Get
 
 - Next.js app with `<openai-chatkit>` web component and theming controls
 - API endpoint for creating a session at [`app/api/create-session/route.ts`](app/api/create-session/route.ts)
 - Config file for starter prompts, theme, placeholder text, and greeting message
+- Code to recreate the agent located in agents-sdk
 
 ## Getting Started
 
